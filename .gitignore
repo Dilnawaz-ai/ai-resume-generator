@@ -1,0 +1,9 @@
+backend/target/
+*.jar
+*.class
+frontend/node_modules/
+frontend/dist/
+.env
+.idea/
+.vscode/
+*.log
