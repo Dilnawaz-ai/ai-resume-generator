@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-label="AI Resume Generator Architecture">
+  <rect width="880" height="260" rx="16" fill="#0f172a" />
+  <text x="32" y="40" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">AI Resume Generator — Guided Flow &amp; Architecture</text>
+  <text x="32" y="62" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#94a3b8">Mandatory steps block empty submission (no Skip) · Optional sections offer Skip · Pluggable LLM + ATS fallback</text>
+
+  <!-- Step 1 -->
+  <rect x="32" y="92" width="185" height="128" rx="12" fill="#1e293b" stroke="#f43f5e" stroke-width="1.5" />
+  <text x="48" y="118" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#fda4af">REQUIRED (NO SKIP)</text>
+  <text x="48" y="142" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">1–4. Core Steps</text>
+  <text x="48" y="164" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• Personal Details</text>
+  <text x="48" y="182" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• Role &amp; Career Note</text>
+  <text x="48" y="200" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• Education &amp; Skills</text>
+
+  <path d="M222 156 L254 156" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Step 2 -->
+  <rect x="258" y="92" width="185" height="128" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+  <text x="274" y="118" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#7dd3fc">OPTIONAL (SKIPPABLE)</text>
+  <text x="274" y="142" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">5–8. Enrichment</text>
+  <text x="274" y="164" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• Work Experience</text>
+  <text x="274" y="182" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• Projects &amp; Certs</text>
+  <text x="274" y="200" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• LinkedIn / GitHub</text>
+
+  <path d="M448 156 L480 156" stroke="#64748b" stroke-width="2" />
+
+  <!-- Step 3 -->
+  <rect x="484" y="92" width="175" height="128" rx="12" fill="#1e293b" stroke="#6366f1" stroke-width="1.5" />
+  <text x="500" y="118" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#a5b4fc">SPRING BOOT API</text>
+  <text x="500" y="142" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">AI &amp; ATS Engine</text>
+  <text x="500" y="164" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• OpenAI-compatible</text>
+  <text x="500" y="182" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• Deterministic fallback</text>
+  <text x="500" y="200" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• ATS Score &amp; Markdown</text>
+
+  <path d="M664 156 L696 156" stroke="#64748b" stroke-width="2" />
+
+  <!-- Step 4 -->
+  <rect x="700" y="92" width="148" height="128" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+  <text x="716" y="118" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#6ee7b7">EXPORT READY</text>
+  <text x="716" y="142" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">ATS Resume</text>
+  <text x="716" y="164" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• 3 Live Templates</text>
+  <text x="716" y="182" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• Print / Save PDF</text>
+  <text x="716" y="200" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">• Download .md</text>
+</svg>
